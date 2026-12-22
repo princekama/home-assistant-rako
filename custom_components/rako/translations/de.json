@@ -1,0 +1,23 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Das Gerät ist bereits eingerichtet"
+        },
+        "error": {
+            "cannot_connect": "Verbindung fehlgeschlagen",
+            "unknown": "Unerwarteter Fehler"
+        },
+        "step": {
+            "user": {
+                "data": {
+                    "name": "Clientname",
+                    "host": "Host"
+                },
+                "data_description": {
+                    "name": "Name zur Identifizierung der Clients am Rako Hub"
+                },
+                "description": "Rako Hub hinzufügen"
+            }
+        }
+    }
+}
